@@ -114,4 +114,7 @@ Claude Plugins
 
 - find skills that have already been made by others so you don't have too
 
-
+Three useful plugins
+- Atlassian for jira
+- Claude engineering
+- Claude skill creator
