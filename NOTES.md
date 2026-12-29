@@ -27,6 +27,7 @@
 - M1 and M3
 
 ## Session 2 - M1 and M3 moduals
+M1:
 - In AI computer finds the rules
 
 TRAINING LOOP
@@ -68,3 +69,49 @@ A comparator compares it with the input and outputs "too high" or "too low."
 An up/down counter adjusts the register by one step on the next clock edge.
 
 The circuit never solves for the answer directly. It measures which way it's wrong, takes a step, and repeats.
+
+M3:
+
+Strong Prompt
+- Goal what you want and why
+- Context, relevent information, files, what already exists
+- Constraints, language, libraries, style and what not to touch
+- Definition of done, tests pass, specific output, file created
+- Process, how the ai should proceed, ask questions while or build and ask
+
+Habits
+- Ask for a plan and approve before code
+- One feature at a time
+- Have the ai test itself
+- Have the AI explain the code
+- After long convo, summarize and restart the chat
+
+- Memory files are a markdown file the agent reads at the start of a session
+- They contain short instructions, commands, rules, and lessons for the agent to recontextualize itself with
+
+Session routine
+- Session start prompt, context, rules, and criteria
+
+Session end prompt
+
+Before we stop: 
+1) Summarize what we built and what's still open. 
+2) List anything I should understand better, with a 2-sentence explanation 
+each. 
+3) Propose additions to CLAUDE.md "Lessons learned" (only things that will 
+matter next time). 
+4) Draft a commit message. 
+5) Is anything we did today 
+something I'll repeat? If so, suggest turning it into a skill.
+
+Skills
+
+- similar multi step instructions can be made into a skill
+- /skillname to run
+- skills can hold large amount of procedures since they are only used when called
+
+Claude Plugins
+
+- find skills that have already been made by others so you don't have too
+
+
